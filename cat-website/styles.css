@@ -1,0 +1,547 @@
+/* Подключение шрифтов */
+@font-face {
+    font-family: 'Caveat';
+    src: url('./fonts/Caveat-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('./fonts/Inter-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('./fonts/Inter-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* Базовые стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden; /* Убираем горизонтальный скролл */
+    width: 100%;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: #000;
+    background-color: #e6d8d8;
+    width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Header - незафиксированная шапка */
+.header {
+    position: relative; /* Изменил с fixed на relative */
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 1920px;
+    height: 130px;
+    z-index: 1000;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 0;
+    margin-top: 68px; /* Добавил отступ сверху */
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 62px;
+    width: 100%;
+    max-width: calc(12 * 95px + 11 * 20px);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-family: 'Caveat', cursive;
+    font-weight: 700;
+    font-size: 32px;
+    color: #f2358a;
+    letter-spacing: 7.68px;
+    margin: 0;
+}
+
+.nav {
+    display: flex;
+    gap: 80px;
+}
+
+.nav-link {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    color: #000;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #f2358a;
+}
+
+/* Main Content */
+.main-content {
+    padding-top: 0; /* Убрал отступ, так как шапка не зафиксирована */
+    max-width: 1920px;
+    margin: 0 auto;
+    background-color: #e6d8d8;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 176px 0 0;
+    min-height: 1007px;
+    position: relative;
+    max-width: calc(12 * 95px + 11 * 20px);
+    margin: 0 auto;
+}
+
+.hero-content {
+    width: calc(5 * 95px + 4 * 20px); /* 5 колонок */
+}
+
+.hero-title {
+    font-family: 'Caveat', cursive;
+    font-weight: 700;
+    font-size: 150px;
+    line-height: 103px;
+    color: #f2358a;
+    margin-bottom: 40px;
+}
+
+.hero-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 40px;
+    letter-spacing: 2.42px;
+    color: #000;
+    margin-bottom: 40px;
+}
+
+.hero-image {
+    width: calc(7 * 95px + 6 * 20px); /* 7 колонок */
+    display: flex;
+    justify-content: flex-end; /* Выравнивание по правому краю */
+    align-items: center;
+    position: relative;
+    /* Убрал overflow: hidden чтобы кнопка была видна */
+}
+
+.hero-cat-image {
+    width: 680px;
+    height: 680px;
+    border-radius: 50px;
+    object-fit: cover;
+}
+
+/* Кнопка "УСЛУГИ" - под подзаголовком */
+.services-btn {
+    position: relative; /* Изменил с absolute на relative */
+    width: 260px;
+    height: 260px;
+    background-color: #000000; /* Черный фон */
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    color: white; /* Белый текст */
+    z-index: 10;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 40px; /* Отступ от подзаголовка */
+}
+
+.services-btn:hover {
+    background-color: #F2358A; /* Розовый при наведении */
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.services-btn:active {
+    background-color: #F2358A; /* Розовый при нажатии */
+    transform: scale(0.98);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Services Section */
+.services {
+    padding: 80px 0;
+    max-width: calc(12 * 95px + 11 * 20px);
+    margin: 0 auto;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, calc(4 * 95px + 3 * 20px)); /* 3 колонки по 4 грид-колонки */
+    gap: 20px 20px; /* Горизонтальный gap 20px, вертикальный gap 20px */
+    row-gap: 80px; /* Увеличенное расстояние между рядами */
+    align-items: stretch; /* Растягивание карточек по высоте */
+    width: 100%;
+}
+
+.service-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 100%; /* Одинаковая высота карточек */
+}
+
+.service-image {
+    width: 440px;
+    height: 440px;
+    border-radius: 30px;
+    object-fit: cover;
+    margin-bottom: 40px; /* Увеличил с 20px до 40px */
+    flex-shrink: 0; /* Изображение не сжимается */
+}
+
+.service-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 29px;
+    color: #000;
+    margin-bottom: 40px; /* Увеличил с 20px до 40px */
+    width: 440px;
+    min-height: 87px; /* Фиксированная высота для выравнивания кнопок */
+    display: flex;
+    align-items: flex-start;
+    flex-grow: 1; /* Заголовок растягивается */
+}
+
+.order-btn {
+    width: 210px;
+    height: 60px;
+    background-color: #f2358a;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    letter-spacing: 2.42px;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: auto; /* Кнопка прижимается к низу */
+}
+
+.order-btn:hover {
+    background-color: #000;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.order-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Video Section - после услуг */
+.video-section {
+    padding: 80px 0;
+    text-align: center;
+    max-width: calc(12 * 95px + 11 * 20px);
+    margin: 0 auto;
+}
+
+.video-title {
+    font-family: 'Caveat', cursive;
+    font-weight: 700;
+    font-size: 61px;
+    color: #f2358a;
+    margin-bottom: 40px;
+}
+
+.video-container {
+    margin: 2rem 0;
+    text-align: center;
+    width: 100%;
+}
+
+.video-container video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer - простое решение */
+.footer {
+    background-color: #DEF7F4;
+    width: 100%;
+    min-height: 615px;
+    margin: 100px 0 0 0;
+    padding: 80px 0;
+}
+
+.footer-content {
+    max-width: calc(12 * 95px + 11 * 20px);
+    margin: 0 auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+.footer-logo {
+    font-family: 'Caveat', cursive;
+    font-weight: 700;
+    font-size: 32px;
+    color: #f2358a;
+    letter-spacing: 7.68px;
+    margin-bottom: 60px;
+}
+
+.footer-info {
+    display: grid;
+    grid-template-columns: repeat(3, calc(4 * 95px + 3 * 20px)); /* 3 колонки по 4 грид-колонки */
+    gap: 20px;
+    width: 100%;
+}
+
+.contact-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 33px;
+    letter-spacing: 2.52px;
+    color: #f2358a;
+    margin-bottom: 20px;
+}
+
+.contact-text {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 23px;
+    line-height: 30px;
+    color: #f2358a;
+}
+
+/* Адаптивность */
+@media (max-width: 1920px) {
+    .header {
+        max-width: 100%;
+        margin-top: 20px; /* Уменьшенный отступ на меньших экранах */
+    }
+    
+    .header-content {
+        max-width: 90%;
+        padding: 0 5%;
+    }
+    
+    .hero,
+    .video-section,
+    .services {
+        max-width: 90%;
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+    
+    .services-grid,
+    .footer-info {
+        width: 100%;
+    }
+    
+    .footer-content {
+        max-width: 90%;
+        padding: 0 5%;
+    }
+    
+    .footer {
+        width: 100%;
+        min-height: auto;
+    }
+}
+
+@media (max-width: 1400px) {
+    .hero-title {
+        font-size: 120px;
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px 40px; /* Горизонтальный и вертикальный gap */
+        row-gap: 60px; /* Расстояние между рядами для планшетов */
+    }
+    
+    .service-image {
+        width: 100%;
+        max-width: 440px;
+    }
+    
+    .service-title {
+        width: 100%;
+    }
+    
+    .footer-info {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+    
+    .footer {
+        width: 100%;
+        min-height: auto;
+    }
+    
+    .services-btn {
+        width: 200px;
+        height: 200px;
+        font-size: 32px;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        position: relative;
+        height: auto;
+        padding: 20px 0;
+        margin-top: 0; /* Убрал отступ сверху на мобильных */
+        left: 0;
+        transform: none;
+    }
+    
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+        height: auto;
+        max-width: 100%;
+        padding: 0 20px;
+    }
+    
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+        height: auto;
+        max-width: 100%;
+        padding: 0 20px;
+    }
+    
+    .nav {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .nav-link {
+        font-size: 18px;
+    }
+    
+    .main-content {
+        padding-top: 20px;
+    }
+    
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 5%;
+        gap: 40px;
+        min-height: auto;
+        max-width: 100%;
+    }
+    
+    .hero-content,
+    .hero-image {
+        width: 100%;
+    }
+    
+    .hero-title {
+        font-size: 80px;
+        line-height: 80px;
+    }
+    
+    .hero-subtitle {
+        font-size: 18px;
+    }
+    
+    .services-btn {
+        width: 200px;
+        height: 200px;
+        font-size: 32px;
+        margin-top: 20px;
+        align-self: center; /* Центрирование на мобильных */
+    }
+    
+    .footer {
+        width: 100%;
+        min-height: auto;
+        margin: 50px 0 0;
+    }
+    
+    .hero-cat-image {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+    }
+    
+    .video-section {
+        padding: 40px 5%;
+        max-width: 100%;
+    }
+    
+    .video-title {
+        font-size: 40px;
+    }
+    
+    .services {
+        padding: 40px 5%;
+        max-width: 100%;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 40px; /* Расстояние между карточками на мобильных */
+    }
+    
+    .service-image {
+        width: 100%;
+        height: 300px;
+    }
+    
+    .footer-content {
+        max-width: 100%;
+        padding: 0 5%;
+    }
+    
+    .footer-info {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .contact-title {
+        font-size: 24px;
+    }
+    
+    .contact-text {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошачьи радости</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <h1 class="logo">Кошачьи радости</h1>
+            <nav class="nav">
+                <a href="#services" class="nav-link">УСЛУГИ</a>
+                <a href="#video" class="nav-link">ВИДЕО</a>
+                <a href="#contacts" class="nav-link">КОНТАКТЫ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Кошачьи радости</h2>
+                <p class="hero-subtitle">Всё для счастья мурлыки и хозяина</p>
+                <button class="services-btn" onclick="document.querySelector('#services').scrollIntoView({behavior: 'smooth', block: 'start'})">УСЛУГИ</button>
+            </div>
+            <div class="hero-image">
+                <img src="image/2.jpg" alt="Кошка" class="hero-cat-image">
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="image/8.jpg" alt="Расшифровка мяу" class="service-image">
+                    <h4 class="service-title">РАСШИФРОВКА ОДНОГО "МЯУ"</h4>
+                    <button class="order-btn">ЗАКАЗАТЬ</button>
+                </div>
+                
+                <div class="service-card">
+                    <img src="image/65.jpg" alt="Анализ взгляда" class="service-image">
+                    <h4 class="service-title">АНАЛИЗ "КОШАЧЬЕГО ВЗГЛЯДА В ПУСТОТУ"</h4>
+                    <button class="order-btn">ЗАКАЗАТЬ</button>
+                </div>
+                
+                <div class="service-card">
+                    <img src="image/5.jpg" alt="Оптимизация маршрута" class="service-image">
+                    <h4 class="service-title">ОПТИМИЗАЦИЯ МАРШРУТА "МИСКА-ДИВАН-ЛОТОК"</h4>
+                    <button class="order-btn">ЗАКАЗАТЬ</button>
+                </div>
+                
+                <div class="service-card">
+                    <img src="image/7.jpg" alt="Расследование" class="service-image">
+                    <h4 class="service-title">РАССЛЕДОВАНИЕ "КТО ЭТО СДЕЛАЛ?"</h4>
+                    <button class="order-btn">ЗАКАЗАТЬ</button>
+                </div>
+                
+                <div class="service-card">
+                    <img src="image/3.jpg" alt="Анти-вандал" class="service-image">
+                    <h4 class="service-title">СЛУЖБА "АНТИ-ВАНДАЛ" ДЛЯ ЦВЕТОВ</h4>
+                    <button class="order-btn">ЗАКАЗАТЬ</button>
+                </div>
+                
+                <div class="service-card">
+                    <img src="image/4.jpg" alt="Терапия" class="service-image">
+                    <h4 class="service-title">СЕАНСЫ ТЕРАПИИ "ОН СНОВА СИДИТ НА МОЕМ НОУТБУКЕ"</h4>
+                    <button class="order-btn">ЗАКАЗАТЬ</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="video-section" id="video">
+            <h3 class="video-title">КАК Я ВЫБИРАЛА ИГРУШКУ КОШКЕ</h3>
+            <div class="video-container">
+                <video controls width="100%" height="auto">
+                    <source src="Video.mp4" type="video/mp4">
+                    Ваш браузер не поддерживает видео HTML5.
+                </video>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contacts">
+        <div class="footer-content">
+            <h3 class="footer-logo">Кошачьи радости</h3>
+            <div class="footer-info">
+                <div class="contact-block">
+                    <h4 class="contact-title">АДРЕС</h4>
+                    <p class="contact-text">Г. Санкт-Петербург, улица Вокзальная, дом 11</p>
+                </div>
+                <div class="contact-block">
+                    <h4 class="contact-title">ТЕЛЕФОН</h4>
+                    <p class="contact-text">+7 (981) 841-50-71</p>
+                </div>
+                <div class="contact-block">
+                    <h4 class="contact-title">ВРЕМЯ РАБОТЫ</h4>
+                    <p class="contact-text">Пн - Пт: 9:00 - 22:00<br>Сб - Вс: 9:00 - 20:00</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
