@@ -1,3 +1,6 @@
+# Private keys (Coolify etc.)
+private/
+
 # OS files
 Thumbs.db
 Desktop.ini
